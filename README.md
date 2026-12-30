@@ -30,6 +30,16 @@ To add a paper, open `publications.html`, copy one `<li data-topics="...">...</l
 
 To update your CV, upload the new PDF to `assets/cv/` with the same name, `Basheer_Shah_CV.pdf`. Your existing link keeps working.
 
+## Visitor statistics (GoatCounter)
+
+Off until you set it up:
+
+1. Create a free account at https://www.goatcounter.com and choose a site code, e.g. `basheershah`.
+2. Open `assets/js/visits.js` and put that code between the quotes in `SITE_CODE = ''`. Commit.
+3. See your statistics at `https://<your-code>.goatcounter.com`.
+
+The numbers are not shown on the website. To show a total in the footer, set `SHOW_TOTAL = true` in the same file, and turn on "Allow adding visitor counts on your website" in the GoatCounter settings.
+
 ## Research figures
 
 Each theme on the Research page has figure slots. Put the images into `assets/img/research/` with these exact names (PNG):
