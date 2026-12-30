@@ -237,7 +237,7 @@ ul.collab li { margin: 6px 0; }
 
 /* Justified paragraphs and news citations on their own line */
 main p { text-align: justify; hyphens: auto; }
-.news-month .cite { display: block; margin-top: 2px; color: var(--muted); }
+.news-month .cite { display: block; margin-top: 2px; color: var(--ink); }
 .news-month .cite .me { color: var(--ink); }
 
 /* ---------- Research theme figures ---------- */
